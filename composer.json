@@ -3,12 +3,25 @@
     "description": "MOE subscription management package for Laravel — plans, features, metered billing.",
     "type": "library",
     "license": "MIT",
+    "keywords": [
+        "laravel",
+        "subscription",
+        "plan",
+        "billing",
+        "recurring",
+        "trial",
+        "moe"
+    ],
     "authors": [
         {
             "name": "MindOfEmanizer",
             "email": "mindofemanizer@users.noreply.github.com"
         }
     ],
+    "support": {
+        "issues": "https://github.com/mindofemanizer/MOE-Laravel-Subscription/issues",
+        "source": "https://github.com/mindofemanizer/MOE-Laravel-Subscription"
+    },
     "require": {
         "php": "^8.2",
         "illuminate/support": "^11 | ^12 | ^13",
@@ -42,6 +55,7 @@
     "minimum-stability": "stable",
     "prefer-stable": true,
     "config": {
+        "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true
         }

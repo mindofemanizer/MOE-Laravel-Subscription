@@ -1,6 +1,6 @@
-# MOE Laravel Subscription
+﻿# MOE Laravel Subscription
 
-Package manajemen subscription untuk Laravel — plan, fitur, trial, billing, metered usage.
+Package manajemen subscription untuk Laravel â€” plan, fitur, trial, billing, metered usage.
 
 ## Persyaratan
 
@@ -10,7 +10,7 @@ Package manajemen subscription untuk Laravel — plan, fitur, trial, billing, me
 ## Instalasi
 
 ```bash
-composer require moe/laravel-subscription
+composer require moe/laravel-subscription:dev-main
 php artisan vendor:publish --provider="Moe\\Subscription\\SubscriptionServiceProvider" --tag="moe-subscription-config"
 php artisan migrate
 ```
@@ -92,8 +92,8 @@ $remaining = $validator->usageRemaining($sub, 'max_clients');
 ## Status Subscription
 
 ```
-trialing → active → past_due → expired
-              ↓
+trialing â†’ active â†’ past_due â†’ expired
+              â†“
           cancelled (ends_at)
 ```
 
@@ -134,4 +134,4 @@ composer test
 
 ## Lisensi
 
-MIT © MOE (MindOfEmanizer)
+MIT Â© MOE (MindOfEmanizer)
