@@ -1,63 +1,64 @@
-{
-    "name": "moe/laravel-subscription",
-    "description": "MOE subscription management package for Laravel — plans, features, metered billing.",
-    "type": "library",
-    "license": "MIT",
-    "keywords": [
-        "laravel",
-        "subscription",
-        "plan",
-        "billing",
-        "recurring",
-        "trial",
-        "moe"
-    ],
-    "authors": [
-        {
-            "name": "MindOfEmanizer",
-            "email": "mindofemanizer@users.noreply.github.com"
-        }
-    ],
-    "support": {
-        "issues": "https://github.com/mindofemanizer/MOE-Laravel-Subscription/issues",
-        "source": "https://github.com/mindofemanizer/MOE-Laravel-Subscription"
-    },
-    "require": {
-        "php": "^8.2",
-        "illuminate/support": "^11 | ^12 | ^13",
-        "illuminate/database": "^11 | ^12 | ^13"
-    },
-    "require-dev": {
-        "pestphp/pest": "^3.0",
-        "orchestra/testbench": "^8 | ^9 | ^10",
-        "mockery/mockery": "^1.6"
-    },
-    "autoload": {
-        "psr-4": {
-            "Moe\\Subscription\\": "src/"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "Moe\\Subscription\\Tests\\": "tests/"
-        }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Moe\\Subscription\\SubscriptionServiceProvider"
-            ]
-        }
-    },
-    "scripts": {
-        "test": "vendor/bin/pest"
-    },
-    "minimum-stability": "stable",
-    "prefer-stable": true,
-    "config": {
-        "sort-packages": true,
-        "allow-plugins": {
-            "pestphp/pest-plugin": true
-        }
-    }
+﻿{
+    "name":  "moe/laravel-subscription",
+    "description":  "MOE subscription management package for Laravel â€” plans, features, metered billing.",
+    "type":  "library",
+    "license":  "MIT",
+    "keywords":  [
+                     "laravel",
+                     "subscription",
+                     "plan",
+                     "billing",
+                     "recurring",
+                     "trial",
+                     "moe"
+                 ],
+    "authors":  [
+                    {
+                        "name":  "MindOfEmanizer",
+                        "email":  "mindofemanizer@users.noreply.github.com"
+                    }
+                ],
+    "support":  {
+                    "issues":  "https://github.com/mindofemanizer/MOE-Laravel-Subscription/issues",
+                    "source":  "https://github.com/mindofemanizer/MOE-Laravel-Subscription"
+                },
+    "require":  {
+                    "php":  "^8.2",
+                    "illuminate/support":  "^11 | ^12 | ^13",
+                    "illuminate/database":  "^11 | ^12 | ^13"
+                },
+    "require-dev":  {
+                        "pestphp/pest":  "^3.0",
+                        "orchestra/testbench":  "^8 | ^9 | ^10",
+                        "mockery/mockery":  "^1.6"
+                    },
+    "autoload":  {
+                     "psr-4":  {
+                                   "Moe\\Subscription\\":  "src/"
+                               }
+                 },
+    "autoload-dev":  {
+                         "psr-4":  {
+                                       "Moe\\Subscription\\Tests\\":  "tests/"
+                                   }
+                     },
+    "extra":  {
+                  "laravel":  {
+                                  "providers":  [
+                                                    "Moe\\Subscription\\SubscriptionServiceProvider"
+                                                ]
+                              }
+              },
+    "scripts":  {
+                    "test":  "pest",
+                    "test-coverage":  "pest --coverage"
+                },
+    "minimum-stability":  "stable",
+    "prefer-stable":  true,
+    "config":  {
+                   "sort-packages":  true,
+                   "allow-plugins":  {
+                                         "pestphp/pest-plugin":  true
+                                     }
+               }
 }
