@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "moe/laravel-subscription",
     "description":  "MOE subscription management package for Laravel â€” plans, features, metered billing.",
     "type":  "library",
