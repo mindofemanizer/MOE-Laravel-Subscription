@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription;
+namespace Moe\Subscription;
 
 use Illuminate\Support\ServiceProvider;
-use MOE\Subscription\Services\SubscriptionService;
-use MOE\Subscription\Services\SubscriptionValidator;
+use Moe\Subscription\Services\SubscriptionService;
+use Moe\Subscription\Services\SubscriptionValidator;
 
 class SubscriptionServiceProvider extends ServiceProvider
 {

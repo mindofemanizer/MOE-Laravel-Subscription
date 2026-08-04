@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription\Models;
+namespace Moe\Subscription\Models;
 
 use Carbon\Carbon;
 use Illuminate\Database\Eloquent\Model;

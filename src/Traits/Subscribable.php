@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription\Traits;
+namespace Moe\Subscription\Traits;
 
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\Relations\MorphOne;
-use MOE\Subscription\Models\Plan;
-use MOE\Subscription\Models\Subscription;
+use Moe\Subscription\Models\Plan;
+use Moe\Subscription\Models\Subscription;
 
 trait Subscribable
 {
@@ -36,7 +36,7 @@ trait Subscribable
 
     public function subscribeTo(Plan $plan, ?array $options = []): Subscription
     {
-        return app(\MOE\Subscription\Services\SubscriptionService::class)
+        return app(\Moe\Subscription\Services\SubscriptionService::class)
             ->subscribe($this, $plan, $options);
     }
 }

@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Database\Schema\Blueprint;
-use MOE\Subscription\Facades\Subscription;
-use MOE\Subscription\Models\Plan;
-use MOE\Subscription\Models\Subscription as SubscriptionModel;
-use MOE\Subscription\Services\SubscriptionService;
-use MOE\Subscription\Tests\TestCase;
-use MOE\Subscription\Tests\Unit\User;
+use Moe\Subscription\Facades\Subscription;
+use Moe\Subscription\Models\Plan;
+use Moe\Subscription\Models\Subscription as SubscriptionModel;
+use Moe\Subscription\Services\SubscriptionService;
+use Moe\Subscription\Tests\TestCase;
+use Moe\Subscription\Tests\Unit\User;
 
 uses(TestCase::class);
 

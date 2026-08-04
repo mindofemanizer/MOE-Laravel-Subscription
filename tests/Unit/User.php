@@ -1,9 +1,9 @@
 <?php
 
-namespace MOE\Subscription\Tests\Unit;
+namespace Moe\Subscription\Tests\Unit;
 
 use Illuminate\Database\Eloquent\Model;
-use MOE\Subscription\Traits\Subscribable;
+use Moe\Subscription\Traits\Subscribable;
 
 class User extends Model
 {

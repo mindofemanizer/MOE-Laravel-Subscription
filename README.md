@@ -11,7 +11,7 @@ Package manajemen subscription untuk Laravel — plan, fitur, trial, billing, me
 
 ```bash
 composer require moe/laravel-subscription
-php artisan vendor:publish --provider="MOE\\Subscription\\SubscriptionServiceProvider" --tag="moe-subscription-config"
+php artisan vendor:publish --provider="Moe\\Subscription\\SubscriptionServiceProvider" --tag="moe-subscription-config"
 php artisan migrate
 ```
 
@@ -20,7 +20,7 @@ php artisan migrate
 ### 1. Buat Plan
 
 ```php
-use MOE\Subscription\Models\Plan;
+use Moe\Subscription\Models\Plan;
 
 $plan = Plan::create([
     'name' => 'Pro',
@@ -39,7 +39,7 @@ $plan->features()->createMany([
 ### 2. Subscribe
 
 ```php
-use MOE\Subscription\Facades\Subscription;
+use Moe\Subscription\Facades\Subscription;
 
 $sub = Subscription::subscribe($user, $plan);
 // Status 'trialing' (kalau trial > 0) atau 'active'
@@ -100,7 +100,7 @@ trialing → active → past_due → expired
 ## Subscribable (Trait)
 
 ```php
-use MOE\Subscription\Traits\Subscribable;
+use Moe\Subscription\Traits\Subscribable;
 
 class User extends Model
 {

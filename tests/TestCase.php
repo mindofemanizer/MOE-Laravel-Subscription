@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription\Tests;
+namespace Moe\Subscription\Tests;
 
 use Orchestra\Testbench\TestCase as Orchestra;
 
@@ -11,7 +11,7 @@ class TestCase extends Orchestra
     protected function getPackageProviders($app): array
     {
         return [
-            \MOE\Subscription\SubscriptionServiceProvider::class,
+            \Moe\Subscription\SubscriptionServiceProvider::class,
         ];
     }
 

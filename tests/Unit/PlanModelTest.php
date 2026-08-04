@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use MOE\Subscription\Models\Plan;
-use MOE\Subscription\Models\PlanFeature;
-use MOE\Subscription\Tests\TestCase;
+use Moe\Subscription\Models\Plan;
+use Moe\Subscription\Models\PlanFeature;
+use Moe\Subscription\Tests\TestCase;
 
 uses(TestCase::class);
 

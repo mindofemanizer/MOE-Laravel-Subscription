@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription\Services;
+namespace Moe\Subscription\Services;
 
 use Carbon\Carbon;
-use MOE\Subscription\Models\Plan;
-use MOE\Subscription\Models\Subscription;
+use Moe\Subscription\Models\Plan;
+use Moe\Subscription\Models\Subscription;
 
 class SubscriptionService
 {

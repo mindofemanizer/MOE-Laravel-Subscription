@@ -21,18 +21,18 @@
     },
     "autoload": {
         "psr-4": {
-            "MOE\\Subscription\\": "src/"
+            "Moe\\Subscription\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "MOE\\Subscription\\Tests\\": "tests/"
+            "Moe\\Subscription\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "MOE\\Subscription\\SubscriptionServiceProvider"
+                "Moe\\Subscription\\SubscriptionServiceProvider"
             ]
         }
     },

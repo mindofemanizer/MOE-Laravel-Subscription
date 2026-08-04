@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace MOE\Subscription\Services;
+namespace Moe\Subscription\Services;
 
-use MOE\Subscription\Models\Plan;
-use MOE\Subscription\Models\PlanFeature;
-use MOE\Subscription\Models\Subscription;
-use MOE\Subscription\Models\SubscriptionUsage;
+use Moe\Subscription\Models\Plan;
+use Moe\Subscription\Models\PlanFeature;
+use Moe\Subscription\Models\Subscription;
+use Moe\Subscription\Models\SubscriptionUsage;
 
 class SubscriptionValidator
 {
