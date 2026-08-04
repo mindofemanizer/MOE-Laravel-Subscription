@@ -4,9 +4,6 @@ declare(strict_types=1);
 
 use Moe\Subscription\Models\Plan;
 use Moe\Subscription\Models\PlanFeature;
-use Moe\Subscription\Tests\TestCase;
-
-uses(TestCase::class);
 
 it('creates plan', function () {
     $plan = Plan::create([

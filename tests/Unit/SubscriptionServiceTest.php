@@ -8,10 +8,7 @@ use Moe\Subscription\Facades\Subscription;
 use Moe\Subscription\Models\Plan;
 use Moe\Subscription\Models\Subscription as SubscriptionModel;
 use Moe\Subscription\Services\SubscriptionService;
-use Moe\Subscription\Tests\TestCase;
 use Moe\Subscription\Tests\Unit\User;
-
-uses(TestCase::class);
 
 beforeEach(function () {
     Schema::create('users', function (Blueprint $table) {
