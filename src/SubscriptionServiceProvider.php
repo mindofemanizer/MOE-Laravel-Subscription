@@ -20,12 +20,12 @@ class SubscriptionServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
+
         if ($this->app->runningInConsole()) {
             $this->publishes([
                 __DIR__ . '/../config/moe-subscription.php' => config_path('moe-subscription.php'),
             ], 'moe-subscription-config');
-
-            $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
         }
     }
 }
