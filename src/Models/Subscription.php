@@ -40,6 +40,7 @@ class Subscription extends Model
 
     protected $table = 'subscriptions';
 
+    /** @return BelongsTo<Plan, $this> */
     public function plan(): BelongsTo
     {
         return $this->belongsTo(Plan::class);

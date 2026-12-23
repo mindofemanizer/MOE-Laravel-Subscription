@@ -1,6 +1,6 @@
-﻿# MOE Laravel Subscription
+# MOE Laravel Subscription
 
-Package manajemen subscription untuk Laravel â€” plan, fitur, trial, billing, metered usage.
+Package manajemen subscription untuk Laravel — plan, fitur, trial, billing, metered usage.
 
 ## Persyaratan
 
@@ -92,8 +92,8 @@ $remaining = $validator->usageRemaining($sub, 'max_clients');
 ## Status Subscription
 
 ```
-trialing â†’ active â†’ past_due â†’ expired
-              â†“
+trialing → active → past_due → expired
+              ↓
           cancelled (ends_at)
 ```
 
@@ -134,4 +134,4 @@ composer test
 
 ## Lisensi
 
-MIT Â© MOE (MindOfEmanizer)
+MIT © MOE (MindOfEmanizer)
