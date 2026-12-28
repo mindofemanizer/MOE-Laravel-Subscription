@@ -4,13 +4,13 @@ Package manajemen subscription untuk Laravel — plan, fitur, trial, billing, me
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-subscription:dev-main
+composer require moe/laravel-subscription:^1.0
 php artisan vendor:publish --provider="Moe\\Subscription\\SubscriptionServiceProvider" --tag="moe-subscription-config"
 php artisan migrate
 ```
